@@ -39,8 +39,8 @@ Built and curated by **Kundan Yadav (BabuBhaiKundan)**, the BBK ecosystem is a c
 ### 🎮 Entertainment & Media
 | App | Highlight |
 |:-----|:-----------|
-| **K Tube** | A YouTube alternative that lets you watch and download all videos without any ads. |
-| **BBK TV** | Stream live cricket, IPL matches, and a variety of sports channels completely free. |
+| **K Tube** | A Yo**ube alternative that lets you watch and download all videos without any ads. |
+| **BBK TV** | Stream live cr**ket, I*L matches, and a variety of sports channels completely free. |
 
 ### 🛠️ Utilities & Core Tools
 | App | Highlight |
